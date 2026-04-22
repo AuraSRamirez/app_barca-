@@ -1,0 +1,299 @@
+
+[
+  {
+    "id": 1,
+    "nombre": "Joan García",
+    "dorsal": 13,
+    "posicion": "G",
+    "nacionalidad": "España",
+    "edad": 24,
+    "imagenUrl": "https://github.com/AuraSRamirez/app_barca-/blob/main/Joan%20Garc%C3%ADa.png?raw=true"
+  },
+  {
+    "id": 2,
+    "nombre": "Wojciech Szczesny",
+    "dorsal": 25,
+    "posicion": "G",
+    "nacionalidad": "Polonia",
+    "edad": 36,
+    "imagenUrl": "https://github.com/AuraSRamirez/app_barca-/blob/main/Wojciech%20Szczesny.jpg?raw=true"
+  },
+  {
+    "id": 3,
+    "nombre": "Diego Kochen",
+    "dorsal": 31,
+    "posicion": "G",
+    "nacionalidad": "USA",
+    "edad": 20,
+    "imagenUrl": "https://github.com/AuraSRamirez/app_barca-/blob/main/Diego%20Kochen.jpg?raw=true"
+  },
+  {
+    "id": 4,
+    "nombre": "Eder Aller",
+    "dorsal": 33,
+    "posicion": "G",
+    "nacionalidad": "España",
+    "edad": 19,
+    "imagenUrl": "https://github.com/AuraSRamirez/app_barca-/blob/main/Eder%20Aller.jpg?raw=true"
+  },
+  {
+    "id": 5,
+    "nombre": "João Cancelo",
+    "dorsal": 2,
+    "posicion": "D",
+    "nacionalidad": "Portugal",
+    "edad": 31,
+    "imagenUrl": "https://github.com/AuraSRamirez/app_barca-/blob/main/Jo%C3%A3o%20Cancelo.jpg?raw=true"
+  },
+  {
+    "id": 6,
+    "nombre": "Alejandro Balde",
+    "dorsal": 3,
+    "posicion": "D",
+    "nacionalidad": "España",
+    "edad": 22,
+    "imagenUrl": "https://github.com/AuraSRamirez/app_barca-/blob/main/Alejandro%20Balde.jpg?raw=true"
+  },
+  {
+    "id": 7,
+    "nombre": "Ronald Araújo",
+    "dorsal": 4,
+    "posicion": "D",
+    "nacionalidad": "Uruguay",
+    "edad": 27,
+    "imagenUrl": "https://github.com/AuraSRamirez/app_barca-/blob/main/Ronald%20Ara%C3%BAjo.jpg?raw=true"
+  },
+  {
+    "id": 8,
+    "nombre": "Pau Cubarsí",
+    "dorsal": 5,
+    "posicion": "D",
+    "nacionalidad": "España",
+    "edad": 19,
+    "imagenUrl": "https://github.com/AuraSRamirez/app_barca-/blob/main/Pau%20Cubars%C3%AD.jpg?raw=true"
+  },
+  {
+    "id": 9,
+    "nombre": "Andreas Christensen",
+    "dorsal": 15,
+    "posicion": "D",
+    "nacionalidad": "Dinamarca",
+    "edad": 30,
+    "imagenUrl": "https://github.com/AuraSRamirez/app_barca-/blob/main/Andreas%20Christensen.jpg?raw=true"
+  },
+  {
+    "id": 10,
+    "nombre": "Gerard Martín",
+    "dorsal": 18,
+    "posicion": "D",
+    "nacionalidad": "España",
+    "edad": 24,
+    "imagenUrl": "https://github.com/AuraSRamirez/app_barca-/blob/main/Andreas%20Christensen.jpg?raw=true"
+  },
+  {
+    "id": 11,
+    "nombre": "Jules Koundé",
+    "dorsal": 23,
+    "posicion": "D",
+    "nacionalidad": "Francia",
+    "edad": 27,
+    "imagenUrl": "https://github.com/AuraSRamirez/app_barca-/blob/main/Jules%20Kound%C3%A9.jpg?raw=true"
+  },
+  {
+    "id": 12,
+    "nombre": "Eric García",
+    "dorsal": 24,
+    "posicion": "D",
+    "nacionalidad": "España",
+    "edad": 25,
+    "imagenUrl": "https://github.com/AuraSRamirez/app_barca-/blob/main/Eric%20Garc%C3%ADa.jpg?raw=true"
+  },
+  {
+    "id": 13,
+    "nombre": "Jofre Torrents",
+    "dorsal": 26,
+    "posicion": "D",
+    "nacionalidad": "España",
+    "edad": 19,
+    "imagenUrl": "https://github.com/AuraSRamirez/app_barca-/blob/main/Jofre%20Torrents.jpg?raw=true"
+  },
+  {
+    "id": 14,
+    "nombre": "Álvaro Cortés",
+    "dorsal": 36,
+    "posicion": "D",
+    "nacionalidad": "España",
+    "edad": 21,
+    "imagenUrl": "https://github.com/AuraSRamirez/app_barca-/blob/main/%C3%81lvaro%20Cort%C3%A9s.jpg?raw=true"
+  },
+  {
+    "id": 15,
+    "nombre": "Xavi Espart",
+    "dorsal": 42,
+    "posicion": "D",
+    "nacionalidad": "España",
+    "edad": 18,
+    "imagenUrl": "https://github.com/AuraSRamirez/app_barca-/blob/main/Xavi%20Espart.jpg?raw=true"
+  },
+  {
+    "id": 16,
+    "nombre": "Gavi",
+    "dorsal": 6,
+    "posicion": "M",
+    "nacionalidad": "España",
+    "edad": 21,
+    "imagenUrl": "https://github.com/AuraSRamirez/app_barca-/blob/main/Gavi.jpg?raw=true"
+  },
+  {
+    "id": 17,
+    "nombre": "Pedri",
+    "dorsal": 8,
+    "posicion": "M",
+    "nacionalidad": "España",
+    "edad": 23,
+    "imagenUrl": "https://github.com/AuraSRamirez/app_barca-/blob/main/Pedri.jpg?raw=true"
+  },
+  {
+    "id": 18,
+    "nombre": "Fermín López",
+    "dorsal": 16,
+    "posicion": "M",
+    "nacionalidad": "España",
+    "edad": 22,
+    "imagenUrl": "https://github.com/AuraSRamirez/app_barca-/blob/main/Ferm%C3%ADn%20L%C3%B3pez.jpg?raw=true"
+  },
+  {
+    "id": 19,
+    "nombre": "Marc Casadó",
+    "dorsal": 17,
+    "posicion": "M",
+    "nacionalidad": "España",
+    "edad": 22,
+    "imagenUrl": "https://github.com/AuraSRamirez/app_barca-/blob/main/Marc%20Casad%C3%B3.jpeg?raw=true"
+  },
+  {
+    "id": 20,
+    "nombre": "Dani Olmo",
+    "dorsal": 20,
+    "posicion": "M",
+    "nacionalidad": "España",
+    "edad": 27,
+    "imagenUrl": "https://github.com/AuraSRamirez/app_barca-/blob/main/Dani%20Olmo.jpg?raw=true"
+  },
+  {
+    "id": 21,
+    "nombre": "Frenkie de Jong",
+    "dorsal": 21,
+    "posicion": "M",
+    "nacionalidad": "Holanda",
+    "edad": 28,
+    "imagenUrl": "https://github.com/AuraSRamirez/app_barca-/blob/main/Frenkie%20de%20Jong.jpg?raw=true"
+  },
+  {
+    "id": 22,
+    "nombre": "Marc Bernal",
+    "dorsal": 22,
+    "posicion": "M",
+    "nacionalidad": "España",
+    "edad": 18,
+    "imagenUrl": "https://github.com/AuraSRamirez/app_barca-/blob/main/Marc%20Bernal.jpg?raw=true"
+  },
+  {
+    "id": 23,
+    "nombre": "Guille Fernández",
+    "dorsal": 30,
+    "posicion": "M",
+    "nacionalidad": "España",
+    "edad": 17,
+    "imagenUrl": "https://github.com/AuraSRamirez/app_barca-/blob/main/Guille%20Fern%C3%A1ndez.jpg?raw=true"
+  },
+  {
+    "id": 24,
+    "nombre": "Juan Hernández",
+    "dorsal": 41,
+    "posicion": "M",
+    "nacionalidad": "España",
+    "edad": 18,
+    "imagenUrl": "https://github.com/AuraSRamirez/app_barca-/blob/main/Juan%20Hern%C3%A1ndez.jpg?raw=true"
+  },
+  {
+    "id": 25,
+    "nombre": "Tomás Marqués",
+    "dorsal": 43,
+    "posicion": "M",
+    "nacionalidad": "España",
+    "edad": 19,
+    "imagenUrl": "https://github.com/AuraSRamirez/app_barca-/blob/main/Tom%C3%A1s%20Marqu%C3%A9s.jpg?raw=true"
+  },
+  {
+    "id": 26,
+    "nombre": "Ferran Torres",
+    "dorsal": 7,
+    "posicion": "A",
+    "nacionalidad": "España",
+    "edad": 26,
+    "imagenUrl": "https://github.com/AuraSRamirez/app_barca-/blob/main/Ferran%20Torres.jpg?raw=true"
+  },
+  {
+    "id": 27,
+    "nombre": "Robert Lewandowski",
+    "dorsal": 9,
+    "posicion": "A",
+    "nacionalidad": "Polonia",
+    "edad": 37,
+    "imagenUrl": "https://github.com/AuraSRamirez/app_barca-/blob/main/Robert%20Lewandowski.jpg?raw=true"
+  },
+  {
+    "id": 28,
+    "nombre": "Lamine Yamal",
+    "dorsal": 10,
+    "posicion": "A",
+    "nacionalidad": "España",
+    "edad": 18,
+    "imagenUrl": "https://github.com/AuraSRamirez/app_barca-/blob/main/Lamine%20Yamal.jpg?raw=true"
+  },
+  {
+    "id": 29,
+    "nombre": "Raphinha",
+    "dorsal": 11,
+    "posicion": "A",
+    "nacionalidad": "Brasil",
+    "edad": 29,
+    "imagenUrl": "https://github.com/AuraSRamirez/app_barca-/blob/main/Raphinha.jpg?raw=true"
+  },
+  {
+    "id": 30,
+    "nombre": "Marcus Rashford",
+    "dorsal": 14,
+    "posicion": "A",
+    "nacionalidad": "Inglaterra",
+    "edad": 28,
+    "imagenUrl": "https://github.com/AuraSRamirez/app_barca-/blob/main/Marcus%20Rashford.jpg?raw=true"
+  },
+  {
+    "id": 31,
+    "nombre": "Roony Bardghji",
+    "dorsal": 19,
+    "posicion": "A",
+    "nacionalidad": "Suecia",
+    "edad": 20,
+    "imagenUrl": "https://github.com/AuraSRamirez/app_barca-/blob/main/Roony%20Bardghji.jpg?raw=true"
+  },
+  {
+    "id": 32,
+    "nombre": "Toni Fernández",
+    "dorsal": 29,
+    "posicion": "A",
+    "nacionalidad": "España",
+    "edad": 17,
+    "imagenUrl": "https://github.com/AuraSRamirez/app_barca-/blob/main/Toni%20Fern%C3%A1ndez.jpg?raw=true"
+  },
+  {
+    "id": 33,
+    "nombre": "Daniel Rodríguez",
+    "dorsal": 37,
+    "posicion": "A",
+    "nacionalidad": "España",
+    "edad": 20,
+    "imagenUrl": "https://github.com/AuraSRamirez/app_barca-/blob/main/Daniel%20Rodr%C3%ADguez.jpg?raw=true
+]
