@@ -1,4 +1,3 @@
-
 [
   {
     "id": 1,
@@ -7,7 +6,7 @@
     "posicion": "G",
     "nacionalidad": "España",
     "edad": 24,
-    "imagenUrl": "https://github.com/AuraSRamirez/app_barca-/blob/main/Joan%20Garc%C3%ADa.png?raw=true"
+    "imagenUrl": "https://raw.githubusercontent.com/AuraSRamirez/app_barca-/main/Joan%20Garc%C3%ADa.png"
   },
   {
     "id": 2,
@@ -16,7 +15,7 @@
     "posicion": "G",
     "nacionalidad": "Polonia",
     "edad": 36,
-    "imagenUrl": "https://github.com/AuraSRamirez/app_barca-/blob/main/Wojciech%20Szczesny.jpg?raw=true"
+    "imagenUrl": "https://raw.githubusercontent.com/AuraSRamirez/app_barca-/main/Wojciech%20Szczesny.jpg"
   },
   {
     "id": 3,
@@ -25,7 +24,7 @@
     "posicion": "G",
     "nacionalidad": "USA",
     "edad": 20,
-    "imagenUrl": "https://github.com/AuraSRamirez/app_barca-/blob/main/Diego%20Kochen.jpg?raw=true"
+    "imagenUrl": "https://raw.githubusercontent.com/AuraSRamirez/app_barca-/main/Diego%20Kochen.jpg"
   },
   {
     "id": 4,
@@ -34,7 +33,7 @@
     "posicion": "G",
     "nacionalidad": "España",
     "edad": 19,
-    "imagenUrl": "https://github.com/AuraSRamirez/app_barca-/blob/main/Eder%20Aller.jpg?raw=true"
+    "imagenUrl": "https://raw.githubusercontent.com/AuraSRamirez/app_barca-/main/Eder%20Aller.jpg"
   },
   {
     "id": 5,
@@ -43,7 +42,7 @@
     "posicion": "D",
     "nacionalidad": "Portugal",
     "edad": 31,
-    "imagenUrl": "https://github.com/AuraSRamirez/app_barca-/blob/main/Jo%C3%A3o%20Cancelo.jpg?raw=true"
+    "imagenUrl": "https://raw.githubusercontent.com/AuraSRamirez/app_barca-/main/Jo%C3%A3o%20Cancelo.jpg"
   },
   {
     "id": 6,
@@ -52,7 +51,7 @@
     "posicion": "D",
     "nacionalidad": "España",
     "edad": 22,
-    "imagenUrl": "https://github.com/AuraSRamirez/app_barca-/blob/main/Alejandro%20Balde.jpg?raw=true"
+    "imagenUrl": "https://raw.githubusercontent.com/AuraSRamirez/app_barca-/main/Alejandro%20Balde.jpg"
   },
   {
     "id": 7,
@@ -61,7 +60,7 @@
     "posicion": "D",
     "nacionalidad": "Uruguay",
     "edad": 27,
-    "imagenUrl": "https://github.com/AuraSRamirez/app_barca-/blob/main/Ronald%20Ara%C3%BAjo.jpg?raw=true"
+    "imagenUrl": "https://raw.githubusercontent.com/AuraSRamirez/app_barca-/main/Ronald%20Ara%C3%BAjo.jpg"
   },
   {
     "id": 8,
@@ -70,7 +69,7 @@
     "posicion": "D",
     "nacionalidad": "España",
     "edad": 19,
-    "imagenUrl": "https://github.com/AuraSRamirez/app_barca-/blob/main/Pau%20Cubars%C3%AD.jpg?raw=true"
+    "imagenUrl": "https://raw.githubusercontent.com/AuraSRamirez/app_barca-/main/Pau%20Cubars%C3%AD.jpg"
   },
   {
     "id": 9,
@@ -79,7 +78,7 @@
     "posicion": "D",
     "nacionalidad": "Dinamarca",
     "edad": 30,
-    "imagenUrl": "https://github.com/AuraSRamirez/app_barca-/blob/main/Andreas%20Christensen.jpg?raw=true"
+    "imagenUrl": "https://raw.githubusercontent.com/AuraSRamirez/app_barca-/main/Andreas%20Christensen.jpg"
   },
   {
     "id": 10,
@@ -88,7 +87,7 @@
     "posicion": "D",
     "nacionalidad": "España",
     "edad": 24,
-    "imagenUrl": "https://github.com/AuraSRamirez/app_barca-/blob/main/Andreas%20Christensen.jpg?raw=true"
+    "imagenUrl": "https://raw.githubusercontent.com/AuraSRamirez/app_barca-/main/Gerard%20Mart%C3%ADn.jpg"
   },
   {
     "id": 11,
@@ -97,7 +96,7 @@
     "posicion": "D",
     "nacionalidad": "Francia",
     "edad": 27,
-    "imagenUrl": "https://github.com/AuraSRamirez/app_barca-/blob/main/Jules%20Kound%C3%A9.jpg?raw=true"
+    "imagenUrl": "https://raw.githubusercontent.com/AuraSRamirez/app_barca-/main/Jules%20Kound%C3%A9.jpg"
   },
   {
     "id": 12,
@@ -106,7 +105,7 @@
     "posicion": "D",
     "nacionalidad": "España",
     "edad": 25,
-    "imagenUrl": "https://github.com/AuraSRamirez/app_barca-/blob/main/Eric%20Garc%C3%ADa.jpg?raw=true"
+    "imagenUrl": "https://raw.githubusercontent.com/AuraSRamirez/app_barca-/main/Eric%20Garc%C3%ADa.jpg"
   },
   {
     "id": 13,
@@ -115,7 +114,7 @@
     "posicion": "D",
     "nacionalidad": "España",
     "edad": 19,
-    "imagenUrl": "https://github.com/AuraSRamirez/app_barca-/blob/main/Jofre%20Torrents.jpg?raw=true"
+    "imagenUrl": "https://raw.githubusercontent.com/AuraSRamirez/app_barca-/main/Jofre%20Torrents.jpg"
   },
   {
     "id": 14,
@@ -124,7 +123,7 @@
     "posicion": "D",
     "nacionalidad": "España",
     "edad": 21,
-    "imagenUrl": "https://github.com/AuraSRamirez/app_barca-/blob/main/%C3%81lvaro%20Cort%C3%A9s.jpg?raw=true"
+    "imagenUrl": "https://raw.githubusercontent.com/AuraSRamirez/app_barca-/main/%C3%81lvaro%20Cort%C3%A9s.jpg"
   },
   {
     "id": 15,
@@ -133,7 +132,7 @@
     "posicion": "D",
     "nacionalidad": "España",
     "edad": 18,
-    "imagenUrl": "https://github.com/AuraSRamirez/app_barca-/blob/main/Xavi%20Espart.jpg?raw=true"
+    "imagenUrl": "https://raw.githubusercontent.com/AuraSRamirez/app_barca-/main/Xavi%20Espart.jpg"
   },
   {
     "id": 16,
@@ -142,7 +141,7 @@
     "posicion": "M",
     "nacionalidad": "España",
     "edad": 21,
-    "imagenUrl": "https://github.com/AuraSRamirez/app_barca-/blob/main/Gavi.jpg?raw=true"
+    "imagenUrl": "https://raw.githubusercontent.com/AuraSRamirez/app_barca-/main/Gavi.jpg"
   },
   {
     "id": 17,
@@ -151,7 +150,7 @@
     "posicion": "M",
     "nacionalidad": "España",
     "edad": 23,
-    "imagenUrl": "https://github.com/AuraSRamirez/app_barca-/blob/main/Pedri.jpg?raw=true"
+    "imagenUrl": "https://raw.githubusercontent.com/AuraSRamirez/app_barca-/main/Pedri.jpg"
   },
   {
     "id": 18,
@@ -160,7 +159,7 @@
     "posicion": "M",
     "nacionalidad": "España",
     "edad": 22,
-    "imagenUrl": "https://github.com/AuraSRamirez/app_barca-/blob/main/Ferm%C3%ADn%20L%C3%B3pez.jpg?raw=true"
+    "imagenUrl": "https://raw.githubusercontent.com/AuraSRamirez/app_barca-/main/Ferm%C3%ADn%20L%C3%B3pez.jpg"
   },
   {
     "id": 19,
@@ -169,7 +168,7 @@
     "posicion": "M",
     "nacionalidad": "España",
     "edad": 22,
-    "imagenUrl": "https://github.com/AuraSRamirez/app_barca-/blob/main/Marc%20Casad%C3%B3.jpeg?raw=true"
+    "imagenUrl": "https://raw.githubusercontent.com/AuraSRamirez/app_barca-/main/Marc%20Casad%C3%B3.jpeg"
   },
   {
     "id": 20,
@@ -178,7 +177,7 @@
     "posicion": "M",
     "nacionalidad": "España",
     "edad": 27,
-    "imagenUrl": "https://github.com/AuraSRamirez/app_barca-/blob/main/Dani%20Olmo.jpg?raw=true"
+    "imagenUrl": "https://raw.githubusercontent.com/AuraSRamirez/app_barca-/main/Dani%20Olmo.jpg"
   },
   {
     "id": 21,
@@ -187,7 +186,7 @@
     "posicion": "M",
     "nacionalidad": "Holanda",
     "edad": 28,
-    "imagenUrl": "https://github.com/AuraSRamirez/app_barca-/blob/main/Frenkie%20de%20Jong.jpg?raw=true"
+    "imagenUrl": "https://raw.githubusercontent.com/AuraSRamirez/app_barca-/main/Frenkie%20de%20Jong.jpg"
   },
   {
     "id": 22,
@@ -196,7 +195,7 @@
     "posicion": "M",
     "nacionalidad": "España",
     "edad": 18,
-    "imagenUrl": "https://github.com/AuraSRamirez/app_barca-/blob/main/Marc%20Bernal.jpg?raw=true"
+    "imagenUrl": "https://raw.githubusercontent.com/AuraSRamirez/app_barca-/main/Marc%20Bernal.jpg"
   },
   {
     "id": 23,
@@ -205,7 +204,7 @@
     "posicion": "M",
     "nacionalidad": "España",
     "edad": 17,
-    "imagenUrl": "https://github.com/AuraSRamirez/app_barca-/blob/main/Guille%20Fern%C3%A1ndez.jpg?raw=true"
+    "imagenUrl": "https://raw.githubusercontent.com/AuraSRamirez/app_barca-/main/Guille%20Fern%C3%A1ndez.jpg"
   },
   {
     "id": 24,
@@ -214,7 +213,7 @@
     "posicion": "M",
     "nacionalidad": "España",
     "edad": 18,
-    "imagenUrl": "https://github.com/AuraSRamirez/app_barca-/blob/main/Juan%20Hern%C3%A1ndez.jpg?raw=true"
+    "imagenUrl": "https://raw.githubusercontent.com/AuraSRamirez/app_barca-/main/Juan%20Hern%C3%A1ndez.jpg"
   },
   {
     "id": 25,
@@ -223,7 +222,7 @@
     "posicion": "M",
     "nacionalidad": "España",
     "edad": 19,
-    "imagenUrl": "https://github.com/AuraSRamirez/app_barca-/blob/main/Tom%C3%A1s%20Marqu%C3%A9s.jpg?raw=true"
+    "imagenUrl": "https://raw.githubusercontent.com/AuraSRamirez/app_barca-/main/Tom%C3%A1s%20Marqu%C3%A9s.jpg"
   },
   {
     "id": 26,
@@ -232,7 +231,7 @@
     "posicion": "A",
     "nacionalidad": "España",
     "edad": 26,
-    "imagenUrl": "https://github.com/AuraSRamirez/app_barca-/blob/main/Ferran%20Torres.jpg?raw=true"
+    "imagenUrl": "https://raw.githubusercontent.com/AuraSRamirez/app_barca-/main/Ferran%20Torres.jpg"
   },
   {
     "id": 27,
@@ -241,7 +240,7 @@
     "posicion": "A",
     "nacionalidad": "Polonia",
     "edad": 37,
-    "imagenUrl": "https://github.com/AuraSRamirez/app_barca-/blob/main/Robert%20Lewandowski.jpg?raw=true"
+    "imagenUrl": "https://raw.githubusercontent.com/AuraSRamirez/app_barca-/main/Robert%20Lewandowski.jpg"
   },
   {
     "id": 28,
@@ -250,7 +249,7 @@
     "posicion": "A",
     "nacionalidad": "España",
     "edad": 18,
-    "imagenUrl": "https://github.com/AuraSRamirez/app_barca-/blob/main/Lamine%20Yamal.jpg?raw=true"
+    "imagenUrl": "https://raw.githubusercontent.com/AuraSRamirez/app_barca-/main/Lamine%20Yamal.jpg"
   },
   {
     "id": 29,
@@ -259,7 +258,7 @@
     "posicion": "A",
     "nacionalidad": "Brasil",
     "edad": 29,
-    "imagenUrl": "https://github.com/AuraSRamirez/app_barca-/blob/main/Raphinha.jpg?raw=true"
+    "imagenUrl": "https://raw.githubusercontent.com/AuraSRamirez/app_barca-/main/Raphinha.jpg"
   },
   {
     "id": 30,
@@ -268,7 +267,7 @@
     "posicion": "A",
     "nacionalidad": "Inglaterra",
     "edad": 28,
-    "imagenUrl": "https://github.com/AuraSRamirez/app_barca-/blob/main/Marcus%20Rashford.jpg?raw=true"
+    "imagenUrl": "https://raw.githubusercontent.com/AuraSRamirez/app_barca-/main/Marcus%20Rashford.jpg"
   },
   {
     "id": 31,
@@ -277,7 +276,7 @@
     "posicion": "A",
     "nacionalidad": "Suecia",
     "edad": 20,
-    "imagenUrl": "https://github.com/AuraSRamirez/app_barca-/blob/main/Roony%20Bardghji.jpg?raw=true"
+    "imagenUrl": "https://raw.githubusercontent.com/AuraSRamirez/app_barca-/main/Roony%20Bardghji.jpg"
   },
   {
     "id": 32,
@@ -286,7 +285,7 @@
     "posicion": "A",
     "nacionalidad": "España",
     "edad": 17,
-    "imagenUrl": "https://github.com/AuraSRamirez/app_barca-/blob/main/Toni%20Fern%C3%A1ndez.jpg?raw=true"
+    "imagenUrl": "https://raw.githubusercontent.com/AuraSRamirez/app_barca-/main/Toni%20Fern%C3%A1ndez.jpg"
   },
   {
     "id": 33,
@@ -295,5 +294,6 @@
     "posicion": "A",
     "nacionalidad": "España",
     "edad": 20,
-    "imagenUrl": "https://github.com/AuraSRamirez/app_barca-/blob/main/Daniel%20Rodr%C3%ADguez.jpg?raw=true
+    "imagenUrl": "https://raw.githubusercontent.com/AuraSRamirez/app_barca-/main/Daniel%20Rodr%C3%ADguez.jpg"
+  }
 ]
